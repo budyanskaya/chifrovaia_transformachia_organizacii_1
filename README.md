@@ -17,6 +17,8 @@ INNER JOIN order_details od ON o.order_id = od.order_id
 GROUP BY o.order_id, o.order_date
 ORDER BY o.order_id;
 ```
+<img width="777" height="827" alt="image" src="https://github.com/user-attachments/assets/dbf79872-a725-42eb-b830-680d996adc7f" />
+
 Анализ запроса:
 | Аспект | Бизнес-ценность |
 | :--- | :--- |
@@ -26,13 +28,16 @@ ORDER BY o.order_id;
 
 Запрос 2
 ```
-SELECT 
-    CustomerID AS "ID клиента",
-    ContactName AS "Контактное имя",
-    City AS "Город"
+SELECT
+   Customer_id AS "ID клиента",
+   Contact_name AS "Контактное имя",
+   City AS "Город"
 FROM Customers
 WHERE City IN (SELECT City FROM Employees);
 ```
+<img width="636" height="563" alt="image" src="https://github.com/user-attachments/assets/00f59a52-934f-4535-a221-6805bcab5101" />
+
+
 Анализ запроса:
 | Аспект | Бизнес-ценность |
 | :--- | :--- |
